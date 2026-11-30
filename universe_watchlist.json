@@ -52,37 +52,37 @@
   "replacements": {
     "tech_hardware": [
       {
-        "symbol": "ACMR",
-        "exchange": "NGM",
-        "yahoo_industry": "Semiconductor Equipment & Materials",
-        "name": "ACM Research, Inc.",
-        "price": 45.17,
-        "vol": 0.8957,
-        "dollar_vol": 74346073,
-        "score": 0.2267,
-        "checked": "2026-11-23"
+        "symbol": "GFS",
+        "exchange": "NMS",
+        "yahoo_industry": "Semiconductors",
+        "name": "GLOBALFOUNDRIES Inc.",
+        "price": 38.14,
+        "vol": 0.6369,
+        "dollar_vol": 214962215,
+        "score": 0.2557,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "STM",
         "exchange": "NYQ",
         "yahoo_industry": "Semiconductors",
         "name": "STMicroelectronics N.V.",
-        "price": 43.49,
-        "vol": 0.6405,
-        "dollar_vol": 481941175,
-        "score": 0.2363,
-        "checked": "2026-11-23"
+        "price": 41.67,
+        "vol": 0.6471,
+        "dollar_vol": 488715220,
+        "score": 0.2631,
+        "checked": "2026-11-30"
       },
       {
-        "symbol": "POWI",
-        "exchange": "NMS",
-        "yahoo_industry": "Semiconductors",
-        "name": "Power Integrations, Inc.",
-        "price": 43.62,
-        "vol": 0.6249,
-        "dollar_vol": 39190264,
-        "score": 0.2639,
-        "checked": "2026-11-23"
+        "symbol": "ACMR",
+        "exchange": "NGM",
+        "yahoo_industry": "Semiconductor Equipment & Materials",
+        "name": "ACM Research, Inc.",
+        "price": 45.62,
+        "vol": 0.9045,
+        "dollar_vol": 73747234,
+        "score": 0.2741,
+        "checked": "2026-11-30"
       }
     ],
     "tech_software_ai": [
@@ -91,33 +91,33 @@
         "exchange": "NYQ",
         "yahoo_industry": "Software - Application",
         "name": "BILL Holdings, Inc.",
-        "price": 61.61,
-        "vol": 0.597,
-        "dollar_vol": 130184534,
-        "score": 0.0938,
-        "checked": "2026-11-23"
+        "price": 62.05,
+        "vol": 0.5962,
+        "dollar_vol": 149784261,
+        "score": 0.1188,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "GTLB",
         "exchange": "NMS",
         "yahoo_industry": "Software - Infrastructure",
         "name": "GitLab Inc.",
-        "price": 43.82,
+        "price": 46.22,
         "vol": 0.5882,
-        "dollar_vol": 209312990,
-        "score": 0.2629,
-        "checked": "2026-11-23"
+        "dollar_vol": 173758716,
+        "score": 0.1895,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "INTA",
         "exchange": "NMS",
         "yahoo_industry": "Software - Application",
         "name": "Intapp, Inc.",
-        "price": 43.84,
-        "vol": 0.609,
-        "dollar_vol": 27683056,
-        "score": 0.2664,
-        "checked": "2026-11-23"
+        "price": 45.36,
+        "vol": 0.607,
+        "dollar_vol": 27301137,
+        "score": 0.2397,
+        "checked": "2026-11-30"
       }
     ],
     "financials": [
@@ -126,138 +126,138 @@
         "exchange": "NYQ",
         "yahoo_industry": "Capital Markets",
         "name": "Piper Sandler Companies",
-        "price": 62.06,
-        "vol": 0.3721,
-        "dollar_vol": 55846736,
-        "score": 0.1044,
-        "checked": "2026-11-23"
+        "price": 61.88,
+        "vol": 0.3708,
+        "dollar_vol": 54557343,
+        "score": 0.0766,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "SHG",
         "exchange": "NYQ",
         "yahoo_industry": "Banks - Regional",
         "name": "Shinhan Financial Group Co., Ltd.",
-        "price": 62.87,
-        "vol": 0.3367,
-        "dollar_vol": 14650805,
-        "score": 0.2176,
-        "checked": "2026-11-23"
+        "price": 64.24,
+        "vol": 0.3359,
+        "dollar_vol": 14585058,
+        "score": 0.2129,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "IBKR",
         "exchange": "NMS",
         "yahoo_industry": "Capital Markets",
         "name": "Interactive Brokers Group, Inc.",
-        "price": 76.47,
-        "vol": 0.4079,
-        "dollar_vol": 368623193,
-        "score": 0.3638,
-        "checked": "2026-11-23"
+        "price": 79.05,
+        "vol": 0.4101,
+        "dollar_vol": 366285117,
+        "score": 0.3765,
+        "checked": "2026-11-30"
       }
     ],
     "consumer_discretionary": [
+      {
+        "symbol": "VC",
+        "exchange": "NMS",
+        "yahoo_industry": "Auto Parts",
+        "name": "Visteon Corporation",
+        "price": 82.08,
+        "vol": 0.4133,
+        "dollar_vol": 48132030,
+        "score": 0.2444,
+        "checked": "2026-11-30"
+      },
       {
         "symbol": "BC",
         "exchange": "NYQ",
         "yahoo_industry": "Recreational Vehicles",
         "name": "Brunswick Corporation",
-        "price": 74.66,
-        "vol": 0.3769,
-        "dollar_vol": 56216677,
-        "score": 0.2524,
-        "checked": "2026-11-23"
+        "price": 73.96,
+        "vol": 0.3677,
+        "dollar_vol": 55477422,
+        "score": 0.2572,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "MGA",
         "exchange": "NYQ",
         "yahoo_industry": "Auto Parts",
         "name": "Magna International Inc.",
-        "price": 61.42,
-        "vol": 0.3725,
-        "dollar_vol": 76749066,
-        "score": 0.2822,
-        "checked": "2026-11-23"
-      },
-      {
-        "symbol": "VC",
-        "exchange": "NMS",
-        "yahoo_industry": "Auto Parts",
-        "name": "Visteon Corporation",
-        "price": 84.1,
-        "vol": 0.4108,
-        "dollar_vol": 48693687,
-        "score": 0.2853,
-        "checked": "2026-11-23"
+        "price": 62.87,
+        "vol": 0.3687,
+        "dollar_vol": 75406592,
+        "score": 0.278,
+        "checked": "2026-11-30"
       }
     ],
     "consumer_services": [
-      {
-        "symbol": "QSR",
-        "exchange": "NYQ",
-        "yahoo_industry": "Restaurants",
-        "name": "Restaurant Brands International Inc.",
-        "price": 73.74,
-        "vol": 0.2467,
-        "dollar_vol": 222466251,
-        "score": 0.372,
-        "checked": "2026-11-23"
-      },
       {
         "symbol": "BJRI",
         "exchange": "NMS",
         "yahoo_industry": "Restaurants",
         "name": "BJ's Restaurants, Inc.",
-        "price": 60.9,
-        "vol": 0.4154,
-        "dollar_vol": 29109134,
-        "score": 0.3851,
-        "checked": "2026-11-23"
+        "price": 64.69,
+        "vol": 0.4055,
+        "dollar_vol": 28596078,
+        "score": 0.3194,
+        "checked": "2026-11-30"
+      },
+      {
+        "symbol": "QSR",
+        "exchange": "NYQ",
+        "yahoo_industry": "Restaurants",
+        "name": "Restaurant Brands International Inc.",
+        "price": 76.21,
+        "vol": 0.2438,
+        "dollar_vol": 221077347,
+        "score": 0.3691,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "BIDU",
         "exchange": "NMS",
         "yahoo_industry": "Internet Content & Information",
         "name": "Baidu, Inc.",
-        "price": 65.33,
-        "vol": 0.4711,
-        "dollar_vol": 211150270,
-        "score": 0.4407,
-        "checked": "2026-11-23"
+        "price": 64.54,
+        "vol": 0.4661,
+        "dollar_vol": 209579747,
+        "score": 0.461,
+        "checked": "2026-11-30"
       }
     ],
     "health_care": [
       {
-        "symbol": "PCVX",
+        "symbol": "GMAB",
         "exchange": "NMS",
         "yahoo_industry": "Biotechnology",
-        "name": "Vaxcyte, Inc.",
-        "price": 56.9,
-        "vol": 0.5394,
-        "dollar_vol": 146317502,
-        "score": 0.122,
-        "checked": "2026-11-23"
+        "name": "Genmab A/S",
+        "price": 57.89,
+        "vol": 0.4416,
+        "dollar_vol": 203242700,
+        "score": 0.1064,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "SRRK",
         "exchange": "NMS",
         "yahoo_industry": "Biotechnology",
         "name": "Scholar Rock Holding Corporation",
-        "price": 50.72,
-        "vol": 0.5133,
-        "dollar_vol": 89892984,
-        "score": 0.1292,
-        "checked": "2026-11-23"
+        "price": 53.53,
+        "vol": 0.5099,
+        "dollar_vol": 91199307,
+        "score": 0.1158,
+        "checked": "2026-11-30"
       },
       {
-        "symbol": "GMAB",
-        "exchange": "NMS",
+        "symbol": "TVTX",
+        "exchange": "NGM",
         "yahoo_industry": "Biotechnology",
-        "name": "Genmab A/S",
-        "price": 53.17,
-        "vol": 0.4381,
-        "dollar_vol": 193716203,
-        "score": 0.1538,
-        "checked": "2026-11-23"
+        "name": "Travere Therapeutics, Inc.",
+        "price": 56.01,
+        "vol": 0.5973,
+        "dollar_vol": 102578881,
+        "score": 0.2287,
+        "checked": "2026-11-30"
       }
     ],
     "industrials": [
@@ -266,68 +266,68 @@
         "exchange": "NMS",
         "yahoo_industry": "Airlines",
         "name": "Ryanair Holdings plc",
-        "price": 56.5,
-        "vol": 0.3774,
-        "dollar_vol": 88247156,
-        "score": 0.3358,
-        "checked": "2026-11-23"
+        "price": 55.57,
+        "vol": 0.3736,
+        "dollar_vol": 88563137,
+        "score": 0.3454,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "VVX",
         "exchange": "NYQ",
         "yahoo_industry": "Aerospace & Defense",
         "name": "V2X, Inc.",
-        "price": 71.63,
-        "vol": 0.4173,
-        "dollar_vol": 37498700,
-        "score": 0.4121,
-        "checked": "2026-11-23"
+        "price": 74.53,
+        "vol": 0.4199,
+        "dollar_vol": 36795935,
+        "score": 0.4503,
+        "checked": "2026-11-30"
       },
       {
-        "symbol": "RGR",
-        "exchange": "NYQ",
-        "yahoo_industry": "Aerospace & Defense",
-        "name": "Sturm, Ruger & Company, Inc.",
-        "price": 52.29,
-        "vol": 0.3186,
-        "dollar_vol": 17738740,
-        "score": 0.5826,
-        "checked": "2026-11-23"
+        "symbol": "SKYW",
+        "exchange": "NMS",
+        "yahoo_industry": "Airlines",
+        "name": "SkyWest, Inc.",
+        "price": 81.77,
+        "vol": 0.4075,
+        "dollar_vol": 30732521,
+        "score": 0.5731,
+        "checked": "2026-11-30"
       }
     ],
     "consumer_staples": [
-      {
-        "symbol": "JBSS",
-        "exchange": "NMS",
-        "yahoo_industry": "Packaged Foods",
-        "name": "John B. Sanfilippo & Son, Inc.",
-        "price": 60.98,
-        "vol": 0.3194,
-        "dollar_vol": 9396372,
-        "score": 0.2978,
-        "checked": "2026-11-23"
-      },
       {
         "symbol": "MKC",
         "exchange": "NYQ",
         "yahoo_industry": "Packaged Foods",
         "name": "McCormick & Company, Incorporated",
-        "price": 47.87,
-        "vol": 0.3246,
-        "dollar_vol": 181784380,
-        "score": 0.4061,
-        "checked": "2026-11-23"
+        "price": 48.14,
+        "vol": 0.3268,
+        "dollar_vol": 206133109,
+        "score": 0.3668,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "SENEA",
         "exchange": "NMS",
         "yahoo_industry": "Packaged Foods",
         "name": "Seneca Foods Corporation",
-        "price": 35.42,
-        "vol": 0.4261,
-        "dollar_vol": 17466729,
-        "score": 0.5336,
-        "checked": "2026-11-23"
+        "price": 35.25,
+        "vol": 0.4211,
+        "dollar_vol": 16720938,
+        "score": 0.5175,
+        "checked": "2026-11-30"
+      },
+      {
+        "symbol": "POST",
+        "exchange": "NYQ",
+        "yahoo_industry": "Packaged Foods",
+        "name": "Post Holdings, Inc.",
+        "price": 83.73,
+        "vol": 0.3139,
+        "dollar_vol": 62886037,
+        "score": 0.6415,
+        "checked": "2026-11-30"
       }
     ],
     "energy": [
@@ -336,68 +336,68 @@
         "exchange": "NMS",
         "yahoo_industry": "Oil & Gas E&P",
         "name": "APA Corporation",
-        "price": 44.06,
-        "vol": 0.4468,
-        "dollar_vol": 258321466,
-        "score": 0.0494,
-        "checked": "2026-11-23"
+        "price": 46.77,
+        "vol": 0.4459,
+        "dollar_vol": 257712516,
+        "score": 0.0335,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "VIST",
         "exchange": "NYQ",
         "yahoo_industry": "Oil & Gas E&P",
         "name": "Vista Energy, S.A.B. de C.V.",
-        "price": 50.92,
-        "vol": 0.4518,
-        "dollar_vol": 76895547,
-        "score": 0.1624,
-        "checked": "2026-11-23"
+        "price": 51.93,
+        "vol": 0.4515,
+        "dollar_vol": 73921743,
+        "score": 0.1328,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "BKR",
         "exchange": "NMS",
         "yahoo_industry": "Oil & Gas Equipment & Services",
         "name": "Baker Hughes Company",
-        "price": 46.04,
-        "vol": 0.3564,
-        "dollar_vol": 458121439,
-        "score": 0.2208,
-        "checked": "2026-11-23"
+        "price": 47.89,
+        "vol": 0.3569,
+        "dollar_vol": 449742798,
+        "score": 0.2128,
+        "checked": "2026-11-30"
       }
     ],
     "utilities": [
-      {
-        "symbol": "EXC",
-        "exchange": "NMS",
-        "yahoo_industry": "Utilities - Regulated Electric",
-        "name": "Exelon Corporation",
-        "price": 46.05,
-        "vol": 0.2001,
-        "dollar_vol": 358857354,
-        "score": 0.1853,
-        "checked": "2026-11-23"
-      },
       {
         "symbol": "NWN",
         "exchange": "NYQ",
         "yahoo_industry": "Utilities - Regulated Gas",
         "name": "Northwest Natural Holding Company",
-        "price": 51.08,
-        "vol": 0.2031,
-        "dollar_vol": 14543372,
-        "score": 0.2102,
-        "checked": "2026-11-23"
+        "price": 51.11,
+        "vol": 0.2033,
+        "dollar_vol": 14981677,
+        "score": 0.1971,
+        "checked": "2026-11-30"
+      },
+      {
+        "symbol": "EXC",
+        "exchange": "NMS",
+        "yahoo_industry": "Utilities - Regulated Electric",
+        "name": "Exelon Corporation",
+        "price": 45.93,
+        "vol": 0.1995,
+        "dollar_vol": 356166494,
+        "score": 0.201,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "NI",
         "exchange": "NYQ",
         "yahoo_industry": "Utilities - Regulated Gas",
         "name": "NiSource Inc.",
-        "price": 44.99,
-        "vol": 0.1839,
-        "dollar_vol": 241481409,
-        "score": 0.2929,
-        "checked": "2026-11-23"
+        "price": 45.02,
+        "vol": 0.1825,
+        "dollar_vol": 238023490,
+        "score": 0.3096,
+        "checked": "2026-11-30"
       }
     ],
     "real_estate": [
@@ -406,70 +406,70 @@
         "exchange": "NYQ",
         "yahoo_industry": "Residential Construction",
         "name": "Meritage Homes Corporation",
-        "price": 62.78,
-        "vol": 0.4067,
-        "dollar_vol": 60323280,
-        "score": 0.0848,
-        "checked": "2026-11-23"
+        "price": 64.59,
+        "vol": 0.4023,
+        "dollar_vol": 60081938,
+        "score": 0.0838,
+        "checked": "2026-11-30"
       },
       {
         "symbol": "GRBK",
         "exchange": "NYQ",
         "yahoo_industry": "Residential Construction",
         "name": "Green Brick Partners, Inc.",
-        "price": 57.6,
-        "vol": 0.3481,
-        "dollar_vol": 23234320,
-        "score": 0.1568,
-        "checked": "2026-11-23"
+        "price": 58.94,
+        "vol": 0.3432,
+        "dollar_vol": 21636583,
+        "score": 0.1668,
+        "checked": "2026-11-30"
       },
       {
-        "symbol": "WFG",
+        "symbol": "BLDR",
         "exchange": "NYQ",
-        "yahoo_industry": "Lumber & Wood Production",
-        "name": "West Fraser Timber Co. Ltd.",
-        "price": 64.01,
-        "vol": 0.3342,
-        "dollar_vol": 13360178,
-        "score": 0.2644,
-        "checked": "2026-11-23"
+        "yahoo_industry": "Building Products & Equipment",
+        "name": "Builders FirstSource, Inc.",
+        "price": 60.63,
+        "vol": 0.5255,
+        "dollar_vol": 170072657,
+        "score": 0.2875,
+        "checked": "2026-11-30"
       }
     ],
     "materials": [
-      {
-        "symbol": "ESI",
-        "exchange": "NYQ",
-        "yahoo_industry": "Specialty Chemicals",
-        "name": "Element Solutions Inc",
-        "price": 31.88,
-        "vol": 0.4899,
-        "dollar_vol": 148214605,
-        "score": 0.3356,
-        "checked": "2026-11-23"
-      },
       {
         "symbol": "OR",
         "exchange": "NYQ",
         "yahoo_industry": "Gold",
         "name": "OR Royalties Inc.",
-        "price": 31.99,
-        "vol": 0.4799,
-        "dollar_vol": 30281979,
-        "score": 0.3527,
-        "checked": "2026-11-23"
+        "price": 34.78,
+        "vol": 0.4827,
+        "dollar_vol": 29839136,
+        "score": 0.2706,
+        "checked": "2026-11-30"
       },
       {
-        "symbol": "AVNT",
+        "symbol": "ESI",
         "exchange": "NYQ",
         "yahoo_industry": "Specialty Chemicals",
-        "name": "Avient Corporation",
-        "price": 44.26,
-        "vol": 0.3746,
-        "dollar_vol": 32573291,
-        "score": 0.3743,
-        "checked": "2026-11-23"
+        "name": "Element Solutions Inc",
+        "price": 32.2,
+        "vol": 0.4874,
+        "dollar_vol": 142010153,
+        "score": 0.338,
+        "checked": "2026-11-30"
+      },
+      {
+        "symbol": "PRM",
+        "exchange": "NYQ",
+        "yahoo_industry": "Specialty Chemicals",
+        "name": "Perimeter Group Inc.",
+        "price": 30.06,
+        "vol": 0.5089,
+        "dollar_vol": 35438739,
+        "score": 0.3636,
+        "checked": "2026-11-30"
       }
     ]
   },
-  "replacements_checked": "2026-11-23"
+  "replacements_checked": "2026-11-30"
 }
